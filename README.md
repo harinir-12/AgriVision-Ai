@@ -1,3 +1,4 @@
+🌐 Live Demo: https://agrivision-ai-wrkxhev3ifjx7g8z9hehnu.streamlit.app/
 # 🌱 AgriVision AI – Smart Agriculture Platform
 
 An AI-powered Smart Agriculture Platform built using Python, Streamlit, Machine Learning and Deep Learning.
